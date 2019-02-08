@@ -1,4 +1,4 @@
-# KiteLib Wiki
+# RadioLib Wiki
 
 ## Universal wireless communication library for Arduino
 
