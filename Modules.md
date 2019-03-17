@@ -29,7 +29,7 @@ This page lists all the modules currently supported by RadioLib. It also shows w
 
 ***
 
-## JDY-05
+## JDY-08
 ### BLE module
 **Supported features:** All methods supported by Serial class  
 **Supported protocols:** -  
