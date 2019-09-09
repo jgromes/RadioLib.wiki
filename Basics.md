@@ -16,7 +16,7 @@ The purpose if this page is to show the basic usage of the library API.
 2. Provide the pin setup to the library. This is done using the `Module` constructor in the following format:  
   - **SPI** modules: `Module(cs, int0, int1)`. For example: `SX1278 lora = new Module(10, 2, 3);`  
   - **UART** modules: `Module(tx, rx)`. For example: `ESP8266 wifi = new Module(10, 9);`
-    - Note: On ESP32 and SAMD platforms, an instance of `HardwareSerial` must be provided to the constructor:  
+    - Note: On ESP32 and SAMD platforms, an instance of `HardwareSerial` can be provided to the constructor. When no instance is specified, the constructor will default to `Serial1`:  
 `ESP8266 wifi = new Module(10, 9, &Serial1);`
   
 3. After the object is created, the module has to be initialized using the `begin()` method. Typically, this is done in Arduino `setup()` function. If you want to change the module settings, this can be done by providing appropriate values to the `begin()` method.
