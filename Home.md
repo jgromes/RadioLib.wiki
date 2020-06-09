@@ -19,11 +19,5 @@ RadioLib was originally created as a driver for [**RadioShield**](https://github
 * ### [FOSSASAT picosatellites](https://fossa.systems/) - "Series of PocketQube satellites designed to create a global low-cost IoT network using spread spectrum modulation technology. "
   [<img src="https://i0.wp.com/fossa.systems/wp-content/uploads/2018/07/logo.png?fit=400%2C128&ssl=1" alt="FOSSA Systems logo" height="40%" width="40%">](https://github.com/FOSSASystems/)
 
-**Work in progress warning!**  
-This library is still early in developement. New core features might be added and the ones that are implemented might be changed at any moment! Watch this repository for progress updates.
-
-**This is not the shield you are looking for!**  
-If you're looking for the shield to use with this library, it has its own repository: [https://github.com/jgromes/RadioShield](https://github.com/jgromes/RadioShield)
-
 **DISCLAIMER**  
 This library is provided 'AS IS'. See [License](https://github.com/jgromes/RadioLib/wiki/License) for details.
