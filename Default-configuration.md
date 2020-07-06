@@ -2,12 +2,6 @@ This page shows all the parameters set by default to radio modules and wireless 
 
 __NOTE__: Only the parameters changed by RadioLib are listed here. In addition, the module/protocol may also have other parameters, configuration of which is not implemented in RadioLib. These are not listed on this page - consult the module datasheet or protocol specification.
 
-Legend:
-* Begin method - parameters configurable via `begin()` method.
-* Other - parameters which are not part of the `begin()` method, but can be configured using some other method from the library public API.
-* Inaccessible - parameters which can not be changed by the user.
-* Equivalent to - pseudo-code of calls to configuration methods that will result in the same configuration as the default.
-
 ## Overview
 
 ### FSK modules
@@ -27,6 +21,12 @@ The table below shows default values of parameters that are common accross all s
 | RFM96/98        | 434.0 MHz         | 48.0 kbps | 50.0 kHz            | 125.0 kHz          | 10 dBm       | 16 bits         |
 
 ## Modules
+
+Legend:
+* Begin method - parameters configurable via `begin()` method.
+* Other - parameters which are not part of the `begin()` method, but can be configured using some other method from the library public API.
+* Inaccessible - parameters which can not be changed by the user.
+* Equivalent to - pseudo-code of calls to configuration methods that will result in the same configuration as the default.
 
 ### CC1101
 * Begin method:
@@ -340,6 +340,12 @@ SX128x::setEncoding(0);
 ```
 
 ## Protocols
+
+Legend:
+* Begin method - parameters configurable via `begin()` method.
+* Other - parameters which are not part of the `begin()` method, but can be configured using some other method from the library public API.
+* Inaccessible - parameters which can not be changed by the user.
+* Equivalent to - pseudo-code of calls to configuration methods that will result in the same configuration as the default.
 
 ### AX.25
 * Begin method:
