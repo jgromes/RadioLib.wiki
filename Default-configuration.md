@@ -9,7 +9,7 @@ The table below shows default values of parameters that are common accross all s
 
 | Module type     | Carrier frequency | Bit rate  | Frequency deviation | Receiver bandwidth | Output power | Preamble length |
 | --------------- | ----------------- | --------- | ------------------- | ------------------ | ------------ | --------------- |
-| CC1101          | 434.0 MHz         | 48.0 kbps | 48.0 kHz            | 125.0 kHz          | 10 dBm       | 16 bits         |
+| CC1101          | 434.0 MHz         | 48.0 kbps | 48.0 kHz            | 135.0 kHz          | 10 dBm       | 16 bits         |
 | RF69            | 434.0 MHz         | 48.0 kbps | 50.0 kHz            | 125.0 kHz          | 10 dBm       | 16 bits         |
 | SX1231          | 434.0 MHz         | 48.0 kbps | 50.0 kHz            | 125.0 kHz          | 10 dBm       | 16 bits         |
 | Si443x          | 434.0 MHz         | 48.0 kbps | 50.0 kHz            | 181.1 kHz          | 10 dBm       | 16 bits         |
