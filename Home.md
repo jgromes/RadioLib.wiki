@@ -20,7 +20,7 @@ RadioLib was originally created as a driver for [**RadioShield**](https://github
   [<img src="https://i0.wp.com/fossa.systems/wp-content/uploads/2018/07/logo.png?fit=400%2C128&ssl=1" alt="FOSSA Systems logo" height="40%" width="40%">](https://github.com/FOSSASystems/)
 
 * ### [ClusterDuck Protocol™](http://clusterduckprotocol.org/) - "An easy to use mobile mesh network that can be accessed by people without the need to have specific hardware or pre-downloaded software."
-  [<img src="https://github.com/Call-for-Code/ClusterDuck-Protocol/blob/master/doc/assets/images/cdp.png" alt="ClusterDuck logo" height="40%" width="40%">](https://github.com/Call-for-Code/ClusterDuck-Protocol)
+  [<img src="https://media.githubusercontent.com/media/Call-for-Code/ClusterDuck-Protocol/master/docs/assets/images/CDP_LOGO_small.png" alt="ClusterDuck logo" height="50%" width="50%">](https://github.com/Call-for-Code/ClusterDuck-Protocol)
 
 **DISCLAIMER**  
 This library is provided 'AS IS'. See [License](https://github.com/jgromes/RadioLib/wiki/License) for details.
