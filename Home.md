@@ -7,8 +7,8 @@ RadioLib allows its users to integrate all sorts of different wireless communica
 RadioLib was originally created as a driver for [**RadioShield**](https://github.com/jgromes/RadioShield), but it can be used to control a whole bunch of various wireless modules. Check the [Modules](https://github.com/jgromes/RadioLib/wiki/Modules) page for more information. Not sure where to start? How about [Basics](https://github.com/jgromes/RadioLib/wiki/Basics) and the examples?
 
 ## Some cool open-source projects which use RadioLib - check them out!
-* ### [RFQuack](https://github.com/trendmicro/RFQuack) - "The only versatile RF-analysis tool that quacks!"
-  [<img src="https://github.com/trendmicro/RFQuack/blob/master/docs/imgs/logo.png" alt="RFQuack logo" height="30%" width="30%">](https://github.com/trendmicro/RFQuack)
+* ### [RFQuack](https://github.com/rfquack/RFQuack) - "The only versatile RF-analysis tool that quacks!"
+  [<img src="https://github.com/trendmicro/RFQuack/blob/master/docs/imgs/logo.png" alt="RFQuack logo" height="30%" width="30%">](https://github.com/rfquack/RFQuack)
 
 * ### [Meshtastic™](https://www.meshtastic.org/) - "An opensource hiking, pilot, skiing, Signal-App-extending GPS mesh communicator"
   [<img src="https://avatars3.githubusercontent.com/u/61627050?s=200&v=4" alt="Meshtastic logo" height="10%" width="10%">](https://github.com/meshtastic/Meshtastic-device)
