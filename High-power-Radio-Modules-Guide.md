@@ -34,9 +34,9 @@ The following is a list of all currently available high-power radio modules, wit
 * [Dorji DRF1268TL](http://dorji.com/products-detail.php?ProId=73)
   * SX1268 LoRa module
   * unknown PA
-* [G-Nice RF 1268F30]
+* G-Nice RF 1268F30
   * SX1268 LoRa module
   * unknown PA
-* [HopeRF RFM98PW]
+* [HopeRF RFM98PW](https://www.hoperf.com/modules/lora/RFM98P.html)
   * SX1278 LoRa module
   * unknown PA
