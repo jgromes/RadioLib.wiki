@@ -18,7 +18,7 @@ Click the project name to go the project website, or the logo to check out their
   [<img src="https://disaster.radio/assets/images/navbar-logo.png" alt="disaster.radio logo" height="60%" width="60%">](https://github.com/sudomesh/disaster-radio)
 
 * ### [FOSSASAT picosatellites](https://fossa.systems/) - "Series of PocketQube satellites designed to create a global low-cost IoT network using spread spectrum modulation technology."
-  [<img src="https://i0.wp.com/fossa.systems/wp-content/uploads/2018/07/logo.png?fit=400%2C128&ssl=1" alt="FOSSA Systems logo" height="40%" width="40%">](https://github.com/FOSSASystems/)
+  [<img src="https://i0.wp.com/www.fossa.systems/wp-content/uploads/2021/05/LOGO-FOSSA-blanco-01.png?fit=6431%2C2729&ssl=1" alt="FOSSA Systems logo" height="40%" width="40%">](https://github.com/FOSSASystems/)
 
 * ### [ClusterDuck Protocol™](http://clusterduckprotocol.org/) - "An easy to use mobile mesh network that can be accessed by people without the need to have specific hardware or pre-downloaded software."
   [<img src="https://media.githubusercontent.com/media/Call-for-Code/ClusterDuck-Protocol/master/docs/assets/images/CDP_LOGO_small.png" alt="ClusterDuck logo" height="50%" width="50%">](https://github.com/Call-for-Code/ClusterDuck-Protocol)
