@@ -21,4 +21,6 @@ virtual audio cable
 decoder (e.g. fldigi or soundmodem)
 ```
 
-The other way is to force the module to transmit frequency-modulated audio in the first place. In RadioLib, this is achieved by the AFSKClient class. Unfortunately, not all modules which can transmit 2-FSK digital modes can also transmit AFSK. See the [AFSK Tone](https://github.com/jgromes/RadioLib/blob/master/examples/AFSK/AFSK_Tone/AFSK_Tone.ino) for a complete list. When using AFSK, the transmission can be demodulated as a simple FM broadcast. This mode should also be compatible with most ham radio equipment.
+The other way is to force the module to transmit frequency-modulated audio in the first place. In RadioLib, this is achieved by the AFSKClient class. Unfortunately, not all modules which can transmit 2-FSK digital modes can also transmit AFSK. See the [AFSK Tone](https://github.com/jgromes/RadioLib/blob/master/examples/AFSK/AFSK_Tone/AFSK_Tone.ino) example for a complete list. When using AFSK, the transmission can be demodulated as a simple FM broadcast. This mode should also be compatible with most ham radio equipment.
+
+Finally, RadioLib can also transmit AM-modulated AFSK - see the [AFSK AM Tone](https://github.com/jgromes/RadioLib/blob/master/examples/AFSK/AFSK_Tone_AM/AFSK_Tone_AM.ino) example. This is more spectrally efficient than standard AFSK, however, must be demodulated as AM. It might also be incompatible with some radio equipment such as digipeaters.
