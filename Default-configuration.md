@@ -42,8 +42,8 @@ Legend:
 ### CC1101
 * Begin method:
   * Carrier frequency: 434.0 MHz
-  * Bit rate: 48.0 kbps
-  * Frequency deviation: 48.0 kHz (single-sideband)
+  * Bit rate: 4.8 kbps
+  * Frequency deviation: 5.0 kHz (single-sideband)
   * Receiver bandwidth: 135.0 kHz
   * Output power: 10 dBm
   * Preamble length: 16 bits
@@ -56,7 +56,7 @@ Legend:
 
 Equivalent to:
 ```c++
-CC1101::begin(434.0, 48.0, 48.0, 135.0, 10, 16);
+CC1101::begin(434.0, 4.8, 5.0, 135.0, 10, 16);
 CC1101::variablePacketLengthMode(CC1101_MAX_PACKET_LENGTH);
 CC1101::setSyncWord(0x12, 0xAD, 0, false);
 CC1101::setDataShaping(RADIOLIB_SHAPING_NONE);
@@ -89,8 +89,8 @@ nRF24::setAutoAck(true);
 ### RF69/SX1231
 * Begin method:
   * Carrier frequency: 434.0 MHz
-  * Bit rate: 48.0 kbps
-  * Frequency deviation: 50.0 kHz (single-sideband)
+  * Bit rate: 4.8 kbps
+  * Frequency deviation: 5.0 kHz (single-sideband)
   * Receiver bandwidth: 125.0 kHz
   * Output power: 10 dBm
   * Preamble length: 16 bits
@@ -108,7 +108,7 @@ nRF24::setAutoAck(true);
 
 Equivalent to (assuming RF69):
 ```c++
-RF69::begin(434.0, 48.0, 50.0, 125.0, 10, 16);
+RF69::begin(434.0, 4.8, 5.0, 125.0, 10, 16);
 RF69::variablePacketLengthMode(RF69_MAX_PACKET_LENGTH);
 uint8_t syncWord[] = {0x12, 0xAD};
 RF69::setSyncWord(syncWord, 2);
@@ -122,8 +122,8 @@ RF69::disableAES();
 ### Si443x/RFM2x
 * Begin method:
   * Carrier frequency: 434.0 MHz
-  * Bit rate: 48.0 kbps
-  * Frequency deviation: 50.0 kHz (single-sideband)
+  * Bit rate: 4.8 kbps
+  * Frequency deviation: 5.0 kHz (single-sideband)
   * Receiver bandwidth: 181.1 kHz
   * Output power: 10 dBm
   * Preamble length: 16 bits
@@ -137,7 +137,7 @@ RF69::disableAES();
 
 Equivalent to (assuming Si4432):
 ```c++
-Si4432::begin(434.0, 48.0, 50.0, 181.1, 10, 16);
+Si4432::begin(434.0, 4.8, 5.0, 181.1, 10, 16);
 uint8_t syncWord[] = {0x12, 0xAD};
 Si443x::setSyncWord(syncWord, 2);
 Si443x::setDataShaping(RADIOLIB_SHAPING_NONE);
@@ -175,8 +175,8 @@ SX126x::setCRC(2);
 ### SX126x - FSK modem
 * Begin method:
   * Carrier frequency: 434.0 MHz
-  * Bit rate: 48.0 kbps
-  * Frequency deviation: 50.0 kHz (single-sideband)
+  * Bit rate: 4.8 kbps
+  * Frequency deviation: 5.0 kHz (single-sideband)
   * Receiver bandwidth: 156.2 kHz
   * Output power: 10 dBm
   * Preamble length: 16 bits
@@ -193,7 +193,7 @@ SX126x::setCRC(2);
 
 Equivalent to (assuming SX1268):
 ```c++
-SX1268::beginFSK(434.0, 48.0, 156.2, 10, 16, 1.6, false);
+SX1268::beginFSK(434.0, 4.8, 5.0, 156.2, 10, 16, 1.6, false);
 SX126x::variablePacketLengthMode(SX126X_MAX_PACKET_LENGTH);
 uint8_t syncWord[] = {0x12, 0xAD};
 SX126x::setSyncWord(syncWord, 2);
@@ -231,8 +231,8 @@ SX1278::explicitHeader();
 ### SX127x/RFM9x - FSK modem
 * Begin method:
   * Carrier frequency: 434.0 MHz (for SX1276/77/78/79 and RFM96/98) or 915.0 MHz (for SX1272/73 and RFM95/97)
-  * Bit rate: 48.0 kbps
-  * Frequency deviation: 50.0 kHz (single-sideband)
+  * Bit rate: 4.8 kbps
+  * Frequency deviation: 5.0 kHz (single-sideband)
   * Receiver bandwidth: 125.0 kHz
   * Preamble length: 16 bits
   * Output power: 10 dBm
@@ -253,7 +253,7 @@ SX1278::explicitHeader();
 
 Equivalent to (assuming SX1278):
 ```c++
-SX1278::beginFSK(434.0, 48.0, 125.0, 10, 16, false);
+SX1278::beginFSK(434.0, 4.8, 5.0, 125.0, 10, 16, false);
 SX127x::variablePacketLengthMode(SX127X_MAX_PACKET_LENGTH);
 uint8_t syncWord[] = {0x12, 0xAD};
 SX127x::setSyncWord(syncWord, 2);
