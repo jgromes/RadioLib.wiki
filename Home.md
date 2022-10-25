@@ -2,12 +2,16 @@
 
 ## Universal wireless communication library for Arduino
 
-RadioLib allows its users to integrate all sorts of different wireless communication modules into a single consistent system. Want to add a Bluetooth interface to your ZigBee network? Sure thing! Need to connect LoRa network to the Internet with a GSM module? RadioLib has got your back!
+RadioLib allows its users to integrate all sorts of different wireless communication modules, protocols and even digital modes into a single consistent system. Want to add a Bluetooth interface to your LoRa network? Sure thing! Do you just want to go really old-school and play around with radio teletype, slow-scan TV, or even Hellschreiber using nothing but a cheap radio module? Why not!
 
 RadioLib was originally created as a driver for [**RadioShield**](https://github.com/jgromes/RadioShield), but it can be used to control a whole bunch of various wireless modules. Check the [Modules](https://github.com/jgromes/RadioLib/wiki/Modules) page for more information. Not sure where to start? How about [Basics](https://github.com/jgromes/RadioLib/wiki/Basics) and the [examples](https://github.com/jgromes/RadioLib/tree/master/examples)?
 
 ## Some cool open-source projects which use RadioLib - check them out!
 Click the project name to go the project website, or the logo to check out their source code.
+
+* ### [OpenMQTTGateway](https://docs.openmqttgateway.com/) - "OpenMQTTGateway's project goal is to concentrate in one firmware different technologies and protocols, decreasing by the way the number of physical bridges needed, and hiding the different technologies singularity behind a simple & wide spread communication protocol"
+  [<img src="https://github.com/1technophile/OpenMQTTGateway/blob/development/docs/img/Openmqttgateway_logo.png" alt="OpenMQTTGatewaylogo" height="30%" width="30%">](https://github.com/1technophile/OpenMQTTGateway)
+
 * ### [RFQuack](https://github.com/rfquack/RFQuack) - "The only versatile RF-analysis tool that quacks!"
   [<img src="https://github.com/trendmicro/RFQuack/blob/master/docs/imgs/logo.png" alt="RFQuack logo" height="30%" width="30%">](https://github.com/rfquack/RFQuack)
 
