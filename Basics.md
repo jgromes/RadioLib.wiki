@@ -39,4 +39,4 @@ void setup() {
 }
 ```
 
-Please not that SPI bus MUST be initialized prior to calling the `begin()` method!
+Please note that SPI bus MUST be initialized prior to calling the `begin()` method!
