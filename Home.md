@@ -9,8 +9,11 @@ RadioLib was originally created as a driver for [**RadioShield**](https://github
 ## Some cool open-source projects which use RadioLib - check them out!
 Click the project name to go the project website, or the logo to check out their source code.
 
+* #### [LoRa APRS](https://www.lora-aprs.info/) - "We are a group of amateur radio operators who would like to bring APRS via LoRa to OM’s."
+  [<img src="https://avatars.githubusercontent.com/u/69016568" alt="LoRa APRS logo" height="20%" width="20%">](https://github.com/lora-aprs)
+
 * ### [OpenMQTTGateway](https://docs.openmqttgateway.com/) - "OpenMQTTGateway's project goal is to concentrate in one firmware different technologies and protocols, decreasing by the way the number of physical bridges needed, and hiding the different technologies singularity behind a simple & wide spread communication protocol"
-  [<img src="https://github.com/1technophile/OpenMQTTGateway/blob/development/docs/img/Openmqttgateway_logo.png" alt="OpenMQTTGatewaylogo" height="30%" width="30%">](https://github.com/1technophile/OpenMQTTGateway)
+  [<img src="https://github.com/1technophile/OpenMQTTGateway/blob/development/docs/img/Openmqttgateway_logo.png" alt="OpenMQTTGateway logo" height="30%" width="30%">](https://github.com/1technophile/OpenMQTTGateway)
 
 * ### [RFQuack](https://github.com/rfquack/RFQuack) - "The only versatile RF-analysis tool that quacks!"
   [<img src="https://github.com/trendmicro/RFQuack/blob/master/docs/imgs/logo.png" alt="RFQuack logo" height="30%" width="30%">](https://github.com/rfquack/RFQuack)
