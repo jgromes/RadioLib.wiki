@@ -1,6 +1,6 @@
 # RadioLib Wiki
 
-## Universal wireless communication library for Arduino
+## Universal wireless communication library for embedded devices
 
 RadioLib allows its users to integrate all sorts of different wireless communication modules, protocols and even digital modes into a single consistent system. Want to add a Bluetooth interface to your LoRa network? Sure thing! Do you just want to go really old-school and play around with radio teletype, slow-scan TV, or even Hellschreiber using nothing but a cheap radio module? Why not!
 
