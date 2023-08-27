@@ -9,6 +9,9 @@ RadioLib was originally created as a driver for [**RadioShield**](https://github
 ## Some cool open-source projects which use RadioLib - check them out!
 Click the project name to go the project website, or the logo to check out their source code.
 
+* ### [tinyGS](https://tinygs.com/) - "An open network of Ground Stations distributed around the world to receive and operate LoRa satellites, weather probes and other flying objects, using cheap and versatile modules."
+  [<img src="https://github.com/G4lile0/tinyGS/blob/master/doc/images/TinyGS_logo.png" alt="tinyGSlogo" height="20%" width="20%">](https://github.com/G4lile0/tinyGS)
+
 * #### [LoRa APRS](https://www.lora-aprs.info/) - "We are a group of amateur radio operators who would like to bring APRS via LoRa to OM’s."
   [<img src="https://avatars.githubusercontent.com/u/69016568" alt="LoRa APRS logo" height="20%" width="20%">](https://github.com/lora-aprs)
 
@@ -29,9 +32,6 @@ Click the project name to go the project website, or the logo to check out their
 
 * ### [ClusterDuck Protocol™](http://clusterduckprotocol.org/) - "An easy to use mobile mesh network that can be accessed by people without the need to have specific hardware or pre-downloaded software."
   [<img src="https://media.githubusercontent.com/media/Call-for-Code/ClusterDuck-Protocol/master/docs/assets/images/CDP_LOGO_small.png" alt="ClusterDuck logo" height="50%" width="50%">](https://github.com/Call-for-Code/ClusterDuck-Protocol)
-
-* ### [tinyGS](https://tinygs.com/) - "An open network of Ground Stations distributed around the world to receive and operate LoRa satellites, weather probes and other flying objects, using cheap and versatile modules."
-  [<img src="https://github.com/G4lile0/tinyGS/blob/master/doc/images/TinyGS_logo.png" alt="tinyGSlogo" height="20%" width="20%">](https://github.com/G4lile0/tinyGS)
 
 **DISCLAIMER**  
 This library is provided 'AS IS'. See [License](https://github.com/jgromes/RadioLib/wiki/License) for details.
