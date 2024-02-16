@@ -30,10 +30,11 @@ The following is a list of all currently available high-power radio modules, wit
   * H0606E PA, roughly +12.5 dB gain (frequency-dependent, see datasheet)
 * [Ebyte E22-900M30S](https://www.ebyte.com/en/product-view-news.html?id=453)
   * SX1262 LoRa module, 900 MHz band
-  * YP2233W PA, +26 dB gain
-* [Ebyte E220-900T30D](https://www.ebyte.com/en/product-view-news.html?id=1214)
+  * YP2233W PA, +7.25 dB dB gain (frequency-dependent, see datasheet)
+  * See https://github.com/S5NC/EBYTE_ESP32-S3/blob/main/power%20testing.txt for measured gain
+* [Ebyte E220-900M30S](https://www.ebyte.com/en/product-view-news.html?id=1214)
   * LLCC68 LoRa module, 900 MHz band
-  * YP2233W PA, +26 dB gain
+  * YP2233W PA, +7.25 dB dB gain (frequency-dependent, see datasheet)
 * [Dorji DRF1268TL](http://dorji.com/products-detail.php?ProId=73)
   * SX1268 LoRa module
   * unknown PA
