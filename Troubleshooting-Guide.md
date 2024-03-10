@@ -8,6 +8,7 @@ This page sums up the most frequently encountered issues for different wireless 
 | Reset on transmit | N/A | [Insufficient power supply](https://github.com/jgromes/RadioLib/wiki/Troubleshooting-Guide#insufficient-power-supply) |
 | Unable to initialize | -2 or -16 | [Incorrect SPI interface](https://github.com/jgromes/RadioLib/wiki/Troubleshooting-Guide#incorrect-spi-interface), bad pinout |
 | Receiver timeout | -6 | [Blocking receive mode](https://github.com/jgromes/RadioLib/wiki/Troubleshooting-Guide#receiver-timeout) |
+| SX126x/8x failed to initialize | -706 or -707 | [Incorrect oscillator selected](https://github.com/jgromes/RadioLib/wiki/Troubleshooting-Guide#sx126xsx128x-incorrect-oscillator) |
 
 ## Hardware issues
 
@@ -34,3 +35,7 @@ Some platforms support multiple SPI interfaces. If you do not use the correct on
 ### Receiver timeout
 
 The `receive` method is a blocking method - this means that it will block executuion until an event occurs. In case of RadioLib, this is either packet being received, or a timeout. IF the method finishes with a timeout, it will report a -6 error code. However, this can be expected if there were no packets received during the receive window.
+
+### SX126x/SX128x incorrect oscillator
+
+The SX126x/8x LoRa modules support two different oscillator types - temperature-compensated crystal oscillator (TCXO) or a crystal oscillator (XTAL). Which oscilaltor is used in any given SX126x/8x module is up to the module manufacturer. By default, RadioLib assumes TCXO to be used (since it seems to be the most common choice). However, if your module contains an XTAL, it will fail to initialize with the default settings. To let RadioLib know your module is using XTAL instead of TCXO, either set `SX126x::XTAL` to `true` before calling `begin`, or set `tcxoVoltage` argument of `begin` to 0.
