@@ -4,6 +4,7 @@
 * ### [Debug mode](https://github.com/jgromes/RadioLib/wiki/Debug-mode)
 * ### [Default configuration](https://github.com/jgromes/RadioLib/wiki/Default-configuration)
 * ### [Frequently Asked Questions](https://github.com/jgromes/RadioLib/wiki/Frequently-Asked-Questions)
+* ### [God Mode](https://github.com/jgromes/RadioLib/wiki/God-Mode)
 * ### [High-power Radio Modules](https://github.com/jgromes/RadioLib/wiki/High-power-Radio-Modules-Guide)
 * ### [Interrupt-Based Timing](https://github.com/jgromes/RadioLib/wiki/Interrupt-Based-Timing)
 * ### [License](https://github.com/jgromes/RadioLib/wiki/License)
