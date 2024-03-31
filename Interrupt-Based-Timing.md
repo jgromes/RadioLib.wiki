@@ -1,6 +1,6 @@
 Under some conditions, it may be beneficial to use a custom timer to control timing of protocols and ham radio digital modes, such as RTTY or SSTV. By default, timing of tone lengths is controlled by the Arduino `micros()` function. However, if the precision of this function is insufficient, a custom timing based on interrupt may be provided.
 
-1. Define the `RADIOLIB_INTERRUPT_TIMING` macro in your build system. For standard RadioLib installations, this is most easily achieved by editing the appropriate line in BuildOpt.h
+1. Define the `RADIOLIB_INTERRUPT_TIMING` macro in your build system and set it to 1. For standard RadioLib installations, this is most easily achieved by adding `#define RADIOLIB_INTERRUPT_TIMING  (1)` to BuildOptUser.h
 
 2. Create the interrupt service routine. This is the function that will be called by the interrupt, the only thing it has to do is to call the method `setTimerFlag()`, which will set the timing flag.
 
