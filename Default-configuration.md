@@ -425,6 +425,10 @@ LR1110::beginLRFHSS(434.0, RADIOLIB_LR11X0_LR_FHSS_BW_722_66, RADIOLIB_LR11X0_LR
 LR11x0::setSyncWord(0x12AD101B);
 ```
 
+### LR11x0 - WiFi scan
+
+
+
 ## Protocols
 
 Legend:
