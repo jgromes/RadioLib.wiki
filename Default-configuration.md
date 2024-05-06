@@ -380,6 +380,51 @@ LR1110::explicitHeader();
 LR1110::setCRC(2);
 ```
 
+### LR11x0 - GFSK modem
+* Begin method:
+  * Carrier frequency: 434.0 MHz
+  * Bit rate: 4.8 kbps
+  * Frequency deviation: 5.0 kHz (single-sideband)
+  * Receiver bandwidth: 156.2 kHz
+  * Output power: 10 dBm
+  * Preamble length: 16 bits
+  * TCXO reference voltage: 1.6 V (LR11x0 module with TCXO)
+* Other:
+  * Packet length mode: variable, maximum of RADIOLIB_LR11X0_MAX_PACKET_LENGTH bytes (length byte included in packet)
+  * Sync word: 0x12 0xAD
+  * Data shaping B-T product: 0 (plain 2-FSK, no Gaussian filter applied)
+  * Encoding: NRZ (non-return to zero - no encoding)
+* Inaccessible: -
+
+Equivalent to (assuming LR1110):
+```c++
+LR1110::beginGFSK(434.0, 4.8, 5.0, 156.2, 10, 16, 1.6);
+LR11x0::variablePacketLengthMode(RADIOLIB_LR11X0_MAX_PACKET_LENGTH);
+uint8_t syncWord[] = {0x12, 0xAD};
+SX126x::setSyncWord(syncWord, 2);
+SX126x::setDataShaping(RADIOLIB_SHAPING_NONE);
+SX126x::setEncoding(RADIOLIB_ENCODING_NRZ);
+```
+
+### LR11x0 - LR-FHSS modem
+* Begin method:
+  * Carrier frequency: 434.0 MHz
+  * Bandwidth: 722.66 kHz
+  * Coding rate: 2/3
+  * Output power: 10 dBm
+  * TCXO reference voltage: 1.6 V (LR11x0 module with TCXO)
+* Other:
+  * Sync word: 0x12AD101B
+* Inaccessible:
+  * Bit rate: 488.125 bps
+  * Data shaping B-T product: 1.0
+
+Equivalent to (assuming LR1110):
+```c++
+LR1110::beginLRFHSS(434.0, RADIOLIB_LR11X0_LR_FHSS_BW_722_66, RADIOLIB_LR11X0_LR_FHSS_CR_2_3, 10, 1.6);
+LR11x0::setSyncWord(0x12AD101B);
+```
+
 ## Protocols
 
 Legend:
