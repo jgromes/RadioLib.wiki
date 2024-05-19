@@ -426,8 +426,13 @@ LR11x0::setSyncWord(0x12AD101B);
 ```
 
 ### LR11x0 - WiFi scan
+Thi WiFi scanning functionality of the LR11x0 scan for signals in the 2.4 GHz WiFi bands and returns results in the form of the following structures:
 
+* `LR11x0WifiResult_t` - only basic information, such as the signal frequency, RSSI and MAC address.
+* `LR11x0WifiResultFull_t` - in addition to the above, this results also contains more detailed information such as the frame type and the timestamp.
+* `LR11x0WifiResultExtended_t` - in addition to the above, this results also contains the most detailed iformation, such as the SSID and country code. This result type is only available with scan acquisition mode set to `RADIOLIB_LR11X0_WIFI_ACQ_MODE_FULL_BEACON`.
 
+See the API documentation for the full content of these structures.
 
 ## Protocols
 
