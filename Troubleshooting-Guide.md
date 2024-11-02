@@ -1,4 +1,5 @@
-This page sums up the most frequently encountered issues for different wireless modules and protocols.
+This page sums up the most frequently encountered issues for different wireless modules and protocols. All RadioLib status codes can be found [here.](https://jgromes.github.io/RadioLib/group__status__codes.html)  
+We also have an online [Status Code Decoder](https://jgromes.github.io/status_decoder/decode.html) to help identifying different status codes.
 
 ## Troubleshooting summary
 
