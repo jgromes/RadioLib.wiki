@@ -14,7 +14,6 @@ We also have an online [Status Code Decoder](https://radiolib-org.github.io/stat
 | ESP32/ESP8266 interrupts do not work | N/A | Missing `IRAM_ATTR` from user-provided interrupt service routine. This is a property of the ESP32/ESP8266 architectures when using Arduino and has nothing to do with RadioLib, see [espressif's documentation](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/memory-types.html#iram-instruction-ram). |
 | No downlink after LoRaWAN uplink | -1116 | Not all uplinks to LoRaWAN server result in a downlink. This is not a problem, but rather a common behavior in LoRaWAN. |
 | Output power lower than configured | N/A | Overcurrent protection is likely set to the default value (change it by `radio.setCurrentLimit()`). This can also be caused by insufficient power supply. |
-| LLCC68 module not found | -2 | Often, LLCC68 are mislabeled. If you are seeing the -2 error for LLCC68, enable basic debug. If the basic debug mode shows "SX1261" as the version string, it is likely your radio is actually an SX1261. Use the `SX1261` class instead of `LLCC68`.|
 
 ## Hardware issues
 
