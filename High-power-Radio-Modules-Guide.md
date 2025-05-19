@@ -1,4 +1,4 @@
-This page shows how to use with builtin power amplifier stage, external to the radio transceiver itself. The basic concept of these modules is that the power output of single-chip transceivers is limited, usually at around 20 dBm. To get higher output power, such as 30 dBm, an external PA is required. The overall simplified architecture of the high-power module then looks like this:
+This page shows how to use radio modules with builtin power amplifier stage, external to the radio transceiver itself. The basic concept of these modules is that the power output of single-chip transceivers is limited, usually at around 20 dBm. To get higher output power, such as 30 dBm, an external PA is required. The overall simplified architecture of the high-power module then looks like this:
 
 ```
       +--------------------------------------------+
