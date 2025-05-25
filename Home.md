@@ -12,7 +12,7 @@ Click the project name to go the project website, or the logo to check out their
 * ### [Meshtastic™](https://www.meshtastic.org/) - "An opensource hiking, pilot, skiing, Signal-App-extending GPS mesh communicator"
   [<img src="https://avatars3.githubusercontent.com/u/61627050?s=200&v=4" alt="Meshtastic logo" height="10%" width="10%">](https://github.com/meshtastic/Meshtastic-device)
 
-* ### [MeshCore](https://meshcore.co.uk/) - "Off-line and Off-grid messaging platform for a new era of secure communications."
+* ### [MeshCore™](https://meshcore.co.uk/) - "Off-line and Off-grid messaging platform for a new era of secure communications."
   [<img src="https://meshcore.co.uk/meshcore-logo.png" alt="MeshCore logo" height="20%" width="20%">](https://github.com/ripplebiz/MeshCore/)
 
 * ### [tinyGS](https://tinygs.com/) - "An open network of Ground Stations distributed around the world to receive and operate LoRa satellites, weather probes and other flying objects, using cheap and versatile modules."
