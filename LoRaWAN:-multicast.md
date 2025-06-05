@@ -8,9 +8,8 @@ To start a multicast session, the function `startMulticastSession()` can be used
 
 To receive multicast downlinks, the same method can be used as described for [Class C](https://github.com/jgromes/RadioLib/wiki/LoRaWAN:-Class-C).
 
-***
-
-Multicast over Class C and Unicast over Class C may be active at the same time. To discern whether a Class C downlink belongs to the Unicast or Multicast session, a field `multicast` is available in the downlink event struct. 
+> [!TIP]
+> Multicast over Class C and Unicast over Class C can be active simultaneously. To discern whether a Class C downlink belongs to the Unicast or Multicast session, a field `multicast` is available in the downlink event struct. 
 
 ## TTN
 ### Setup
