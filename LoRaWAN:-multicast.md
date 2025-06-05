@@ -49,7 +49,7 @@ To schedule multicast downlinks, you cannot use the console. Since multicast gro
 1. Set your MQTT client to v3.1 (or v3.1.1) and point it to the host mqtt://eu1.cloud.thethings.network:1883
 1. Configure MQTT through the Application's "Other integrations", and get the username and password. Do not share your password, but do save it somewhere safe! (You can always regenerate it, but this action will invalidate the previous password.)
 1. Configure MQTT Basic Auth using the username and password from the previous step.
-1. Then publish to v3/{mqtt-username}/devices/{multicast-device-id}/down/replace:
+1. Then publish to topic `v3/{mqtt-username}/devices/{multicast-device-id}/down/replace` (fill in your username and device id):
 
 ```json
 {
@@ -71,7 +71,7 @@ To schedule multicast downlinks, you cannot use the console. Since multicast gro
    ]
 }
 ```
-Note that the `frm_payload` is base64-encoded. The example yields a hex-payload `CE771570`. 
+Note that the `frm_payload` is base64-encoded; this example yields a hex-payload `CE771570`. You can of course also change the `f_port` value.
 
 Refer to the TTS documentation for additional details such as time-synchronized downlink transmission.
 
