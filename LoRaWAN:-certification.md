@@ -34,3 +34,7 @@ As mentioned in the first paragraph: 95% is handled by the stack. As long as you
 > Be a friendly neighbour and keep ADR enabled. Do not blast everyone away at SF11/SF12 which is prohibited in any other situation than when ADR is enabled. You may think that there is nobody around, but there are lots of devices talking in the unlicensed radio bands - we do not see these waves but they are always there. Think of doorbells, remote controls, private LoRa networks etc.
 
 With these two things implemented, your device will be 100% good, just lacking the official LA stamp.
+
+***
+### LCTT pre-certification screenshot
+![image](https://github.com/user-attachments/assets/79993da1-904c-4b48-9f6f-d81da32ef218)
