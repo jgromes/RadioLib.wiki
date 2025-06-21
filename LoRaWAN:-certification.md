@@ -11,7 +11,7 @@ It cannot be granted to just a library, as there are plenty of ways to screw up 
 
 
 ## How then is RadioLib 'pre-certified'?
-The LoRa Alliance provides a self-testing tool named LCTT which is available to members of the LA. This can be used to pre-certify your device (i.e. confirm that the implementation is OK) before the LA tests your device itself. The main developer of the LoRaWAN protocol in RadioLib (@StevenCellist) is a teacher at an educational institute. This institute is a member of the LoRa Alliance, and as such, has access to the LCTT tool. With an implementation of TS009 and RadioLib (commit [`494cfb6`](https://github.com/jgromes/RadioLib/commit/494cfb692e6173ae6311dcc3d67cd29b79cc684d)) on a Heltec Wireless Stick Lite V3, this combination yields a `PASS` for all tests applicable to Class A on dynamic channel plans (EU868 was tested) for both OTAA and ABP.
+The LoRa Alliance provides a self-testing tool named LCTT which is available to members of the LA. This can be used to pre-certify your device (i.e. confirm that the implementation is OK) before the LA tests your device itself. The main developer of the LoRaWAN protocol in RadioLib (@StevenCellist) is a teacher at an educational institute. This institute is a member of the LoRa Alliance, and as such, has access to the LCTT tool. With an implementation of TS009 and RadioLib (tag [`lorawan-pre-cert-class-a`](https://github.com/jgromes/RadioLib/releases/tag/lorawan-pre-cert-class-a)) on a Heltec Wireless Stick Lite V3, this combination yields a `PASS` for all tests applicable to Class A on dynamic channel plans (EU868 was tested) for both OTAA and ABP.
 
 Pre-certification for fixed channelplans (such as US915) and Class C will hopefully be added in the future.
 
