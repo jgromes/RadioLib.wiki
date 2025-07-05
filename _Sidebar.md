@@ -12,3 +12,4 @@
 * ### [Porting to non-Arduino Platforms](https://github.com/jgromes/RadioLib/wiki/Porting-to-non-Arduino-Platforms)
 * ### [SDR Digital Modes Guide](https://github.com/jgromes/RadioLib/wiki/SDR-Digital-Modes-Guide)
 * ### [Troubleshooting Guide](https://github.com/jgromes/RadioLib/wiki/Troubleshooting-Guide)
+* ### [Radio Errata Notes](https://github.com/jgromes/RadioLib/wiki/Radio-Errata-Notes)
