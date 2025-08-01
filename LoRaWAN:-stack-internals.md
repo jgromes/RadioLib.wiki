@@ -26,3 +26,10 @@ _This is a mostly unstructured collection of thoughts about the implementation o
 
 ### Classes
 - For LoRaWAN v1.1, the device is supposed to switch to a certain Class whenever requested by the user (as for 1.0.4). However, the device also sends a `DeviceModeInd` command, waiting for `DeviceModeConf`. If the latter is not received, the device may be burning power for nothing. As such, TS001 recommends a certain timeout before reverting to Class A. As this is somewhat cumbersome to track / implement, the Class is switched upon successful reception of `DeviceModeConf`.
+
+
+## Design decisions
+### Non-standard return codes
+The LoRaWAN stack in RadioLib uses non-standard return codes on success for certain functions, such as `beginOTAA()` and `sendReceive()`. This contrasts with the rest of RadioLib that uses `RADIOLIB_ERR_NONE` pretty much everywhere, except whenever an error occurs. The reason for this choice is two-fold:
+1. There are multiple reasons that a function can return success - e.g. in case of the `node.beginX()` functions, it can be both a successful restore as well as a successful join. While one could say that these can be split into separate functions that are unambiguous, we prefer keeping the API small with the same flow across the board, making a distinction through return codes. Passing additional arguments by reference also doesn't help keeping such an API restricted.
+2. The other option would be to make no distinction on internal behaviour, such as session restore or new join, or which downlink window is used for a downlink. However, we think it is very useful and important for users to understand LoRaWAN to a certain degree; if you want to develop devices, you should do so responsibly and to be a responsible user, you need to have a certain level of understanding. Hence the distinctive return codes, forcing a minimum awareness of the protocol.
