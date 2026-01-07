@@ -5,6 +5,7 @@
 * [Class C](https://github.com/jgromes/RadioLib/wiki/LoRaWAN:-Class-C)
 * [Multicast](https://github.com/jgromes/RadioLib/wiki/LoRaWAN:-multicast)
 * [Certification](https://github.com/jgromes/RadioLib/wiki/LoRaWAN:-certification)
+* [Use with One Channel Hub](https://github.com/jgromes/RadioLib/wiki/LoRaWAN:-use-with-One-Channel-Hub)
 
 ## Developer's diaries
 * [Stack internals](https://github.com/jgromes/RadioLib/wiki/LoRaWAN:-stack-internals) (about the implementation)
