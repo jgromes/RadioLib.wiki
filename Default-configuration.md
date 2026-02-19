@@ -20,6 +20,7 @@ The table below shows default values of parameters that are common accross all s
 | RFM95/97        | 915.0 MHz         | 4.8 kbps  | 5.0 kHz             | 125.0 kHz          | 10 dBm       | 16 bits         |
 | RFM96/98        | 434.0 MHz         | 4.8 kbps  | 5.0 kHz             | 125.0 kHz          | 10 dBm       | 16 bits         |
 | LR1110/20       | 434.0 MHz         | 4.8 kbps  | 5.0 kHz             | 156.2 kHz          | 10 dBm       | 16 bits         |
+| LR2021          | 434.0 MHz         | 4.8 kbps  | 5.0 kHz             | 153.8 kHz          | 10 dBm       | 16 bits         |
 
 ### LoRa modules
 The table below shows default values of parameters that are common accross all sub-GHz LoRa modules.
@@ -32,6 +33,7 @@ The table below shows default values of parameters that are common accross all s
 | RFM95/97        | 915.0 MHz         | 125.0 kHz | 9                | 4/7         | private network | 10 dBm       | 8 symbols       |
 | RFM96/98        | 434.0 MHz         | 125.0 kHz | 9                | 4/7         | private network | 10 dBm       | 8 symbols       |
 | LR1110/20       | 434.0 MHz         | 125.0 kHz | 9                | 4/7         | private network | 10 dBm       | 8 symbols       |
+| LR2021          | 434.0 MHz         | 125.0 kHz | 9                | 4/7         | private network | 10 dBm       | 8 symbols       |
 
 ### FSK packet
 For all FSK modules, RadioLib configures the following settings, if the hardware supports it.
@@ -447,6 +449,27 @@ Thi WiFi scanning functionality of the LR11x0 scan for signals in the 2.4 GHz Wi
 * `LR11x0WifiResultExtended_t` - in addition to the above, this results also contains the most detailed iformation, such as the SSID and country code. This result type is only available with scan acquisition mode set to `RADIOLIB_LR11X0_WIFI_ACQ_MODE_FULL_BEACON`.
 
 See the API documentation for the full content of these structures.
+
+### LR2021 - LoRa modem
+* Begin method:
+  * Carrier frequency: 434.0 MHz
+  * Bandwidth: 125.0 kHz (dual-sideband)
+  * Spreading factor: 9
+  * Coding rate: 4/7
+  * Sync word: RADIOLIB_LR2021_LORA_SYNC_WORD_PRIVATE (0x12)
+  * Output power: 10 dBm
+  * Preamble length: 8 symbols
+  * TCXO reference voltage: 1.6 V (LR2021 module with TCXO)
+* Other:
+  * LoRa header mode: explicit
+  * LoRa CRC: enabled, 2 bytes
+
+Equivalent to:
+```c++
+LR2021::begin(434.0, 125.0, 9, 7, RADIOLIB_LR2021_LORA_SYNC_WORD_PRIVATE, 10, 8, 1.6);
+LR2021::explicitHeader();
+LR2021::setCRC(2);
+```
 
 ## Protocols
 
