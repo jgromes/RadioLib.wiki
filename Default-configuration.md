@@ -417,9 +417,9 @@ Equivalent to (assuming LR1110):
 LR1110::beginGFSK(434.0, 4.8, 5.0, 156.2, 10, 16, 1.6);
 LR11x0::variablePacketLengthMode(RADIOLIB_LR11X0_MAX_PACKET_LENGTH);
 uint8_t syncWord[] = {0x12, 0xAD};
-SX126x::setSyncWord(syncWord, 2);
-SX126x::setDataShaping(RADIOLIB_SHAPING_NONE);
-SX126x::setEncoding(RADIOLIB_ENCODING_NRZ);
+LR1110::setSyncWord(syncWord, 2);
+LR1110::setDataShaping(RADIOLIB_SHAPING_NONE);
+LR1110::setEncoding(RADIOLIB_ENCODING_NRZ);
 ```
 
 ### LR11x0 - LR-FHSS modem
@@ -469,6 +469,32 @@ Equivalent to:
 LR2021::begin(434.0, 125.0, 9, 7, RADIOLIB_LR2021_LORA_SYNC_WORD_PRIVATE, 10, 8, 1.6);
 LR2021::explicitHeader();
 LR2021::setCRC(2);
+```
+
+### LR2021 - GFSK modem
+* Begin method:
+  * Carrier frequency: 434.0 MHz
+  * Bit rate: 4.8 kbps
+  * Frequency deviation: 5.0 kHz (single-sideband)
+  * Receiver bandwidth: 153.8 kHz
+  * Output power: 10 dBm
+  * Preamble length: 16 bits
+  * TCXO reference voltage: 1.6 V (LR2021 module with TCXO)
+* Other:
+  * Packet length mode: variable, maximum of RADIOLIB_LR2021_MAX_PACKET_LENGTH bytes (length byte included in packet)
+  * Sync word: 0x12 0xAD
+  * Data shaping B-T product: 0 (plain 2-FSK, no Gaussian filter applied)
+  * Encoding: NRZ (non-return to zero - no encoding)
+* Inaccessible: -
+
+Equivalent to:
+```c++
+LR2021::beginGFSK(434.0, 4.8, 5.0, 153.8, 10, 16, 1.6);
+LR2021::variablePacketLengthMode(RADIOLIB_LR2021_MAX_PACKET_LENGTH);
+uint8_t syncWord[] = {0x12, 0xAD};
+LR2021::setSyncWord(syncWord, 2);
+LR2021::setDataShaping(RADIOLIB_SHAPING_NONE);
+LR2021::setEncoding(RADIOLIB_ENCODING_NRZ);
 ```
 
 ## Protocols
