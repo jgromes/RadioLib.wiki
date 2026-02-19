@@ -497,6 +497,25 @@ LR2021::setDataShaping(RADIOLIB_SHAPING_NONE);
 LR2021::setEncoding(RADIOLIB_ENCODING_NRZ);
 ```
 
+### LR2021 - LR-FHSS modem
+* Begin method:
+  * Carrier frequency: 434.0 MHz
+  * Bandwidth: 722.66 kHz
+  * Coding rate: 2/3
+  * Output power: 10 dBm
+  * TCXO reference voltage: 1.6 V (LR2021 module with TCXO)
+* Other:
+  * Sync word: 0x12AD101B
+* Inaccessible:
+  * Bit rate: 488.125 bps
+  * Data shaping B-T product: 1.0
+
+Equivalent to:
+```c++
+LR2021::beginLRFHSS(434.0, RADIOLIB_LR20210_LR_FHSS_BW_722_66, RADIOLIB_LR2021_LR_FHSS_CR_2_3, 10, 1.6);
+LR2021::setSyncWord(0x12AD101B);
+```
+
 ## Protocols
 
 Legend:
