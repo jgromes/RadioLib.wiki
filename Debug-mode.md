@@ -18,6 +18,24 @@ __NOTE:__ RadioLib DOES NOT automatically initialize the debug port with `Serial
 
 On non-Arduino platforms, `RADIOLIB_DEBUG_PORT` defaults to `stdout`.
 
+### Enabling debug in PlatformIO
+
+To enable debug in PlaformIO, the easiest option is to add the appropraite flags to the project `plaformio.ini` file:
+
+```
+build_flags =
+  -D RADIOLIB_DEBUG_BASIC
+  -D RADIOLIB_DEBUG_PROTOCOL
+```
+
+### Enabling debug in CMake
+
+To enable debug in CMake-based projects, the easiest option is to set `target_compile_definitions` for the `RadioLib` library:
+
+```
+target_compile_definitions(RadioLib PUBLIC RADIOLIB_DEBUG_BASIC RADIOLIB_DEBUG_PROTOCOL)
+```
+
 ## Debug levels
 
 ### RADIOLIB_DEBUG_BASIC ("RLB_DBG")
