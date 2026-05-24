@@ -9,8 +9,10 @@ The purpose if this page is to provide an overview of the basic usage of the lib
     - RST: most modules have a hardware reset pin. If the module doesn't have a reset or chip enable pin (e.g. CC1101), set `rst` to `RADIOLIB_NC`.
     - GPIO: this is the fourth possible pin. It's optional for most modules, but may be required for some. SX127x requires additional interrupt pin to perform CAD and blocking receive. SX126x also uses this pin as the BUSY indication pin. If not in use, this pin can be left unassigned, or set to `RADIOLIB_NC`.
   
-3. After the object is created, the module has to be initialized using the `begin()` method. Typically, this is done in Arduino `setup()` function. If you want to change the module settings, this can be done by providing appropriate values to the `begin()` method.
-  
+3. After the object is created, the module has to be initialized. This is done in the following two steps:
+    - First, setting hardware-specific configuration values. This configuration is passed as member variables of the radio object. For example, for the SX126x LoRa radio modules, if you are using a TCXO oscillator with reference voltage of 1.8V (as opposed to the more widespread value of 1.6V), you have to configure by setting `radio.tcxoVoltage = 1.8;`. It is important to note that this configuration has to be set before calling `radio.begin()`.
+    - Second, calling the `begin()` method. Basic wireless properties like the frequency or data rate are set by passing an appropraite configuration structure to this method (for example, `ConfigLoRa_t`, `ConfigFSK_t` etc.).
+
 4. At this point, your module is ready to send or receive any data you want!
 
 ## Using [**RadioShield**](https://github.com/jgromes/RadioShield)
