@@ -25,14 +25,14 @@ where `P_radiolib` is the power output to be set in RadioLib in dBm, `P_total` i
 ## List of high-power modules
 The following is a list of all currently available high-power radio modules, with PA part numbers (if available).
 
-* [Ebyte E22-400M30S](https://www.ebyte.com/en/product-view-news.aspx?id=454)
+* Ebyte E22-400M30S
   * SX1268 LoRa module, 400 MHz band
   * H0606E PA, roughly +12.5 dB gain (frequency-dependent, see datasheet)
-* [Ebyte E22-900M30S](https://www.ebyte.com/en/product-view-news.html?id=453)
+* Ebyte E22-900M30S
   * SX1262 LoRa module, 900 MHz band
   * YP2233W PA, +7.25 dB dB gain
   * See https://github.com/S5NC/EBYTE_ESP32-S3/blob/main/power%20testing.txt for measured gain
-* [Ebyte E220-900M30S](https://www.ebyte.com/en/product-view-news.html?id=1214)
+* Ebyte E220-900M30S
   * LLCC68 LoRa module, 900 MHz band
   * YP2233W PA, +7.25 dB dB gain
 * [Dorji DRF1268TL](http://dorji.com/products-detail.php?ProId=73)
