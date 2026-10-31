@@ -12,15 +12,22 @@ SPI <---> | Transceiver IC | ---> | External PA | ---> Antenna
       +--------------------------------------------+
 ```
 
-RadioLib can only interface with the transceiver IC. The rest of the setup (external PA, filters, RF switches etc.) can be entirely different on each module, and so it's up to the user to know the gain of the external PA that's being used, and to set the correct output power in RadioLib.
+RadioLib can only interface with the transceiver IC. The rest of the setup (external PA, filters, RF switches etc.) can be entirely different on each module, and so it's up to the user to know the gain of the external PA that's being used. However, RadioLib supports configuring this gain via two methods:
 
-The power level to set in RadioLib (usually via `setOutputPower()` method) can be calculated in the following way:
+* `int16_t PhysicalLayer::setOutputPowerOffset(int8_t offset);` - for simple cases where the offset is a single constant number, positive for gain, negative for loss.
+* `int16_t PhysicalLayer::setOutputPowerOffset(const int8_t* lut, size_t steps);` - for more complex cases where the offset is a function of the input power. The lookup table msut start from the lowest possible output power for that radio, be monotonically non-increasing (the next value in the table is always the same or smaller than the previous one) and be in 1 dB steps.
 
+An example of simple usage using a +5 dB amplifier is below:
+
+```c++
+SX1272 radio;
+radio.setOutputPowerOffset(5); // must be called before begin!
+ConfigLoRa_t cfg;
+cfg.frequency = RADIOLIB_UNIT_MEGA(868);
+cfg.power = 25; // usually, maximum possible output from SX1272 is +20 dBm; with the +5 dB gain, it is now +25 dBm
+int state = radio.begin(cfg);
+(...)
 ```
-P_radiolib [dBm] = P_total [dBm] - A_pa [dB]
-```
-
-where `P_radiolib` is the power output to be set in RadioLib in dBm, `P_total` is the targeted total output power in dBm (usually 30 dBm) and `A_pa` is the gain of the external PA in dB.
 
 ## List of high-power modules
 The following is a list of all currently available high-power radio modules, with PA part numbers (if available).
