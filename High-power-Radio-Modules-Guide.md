@@ -24,7 +24,28 @@ SX1272 radio;
 radio.setOutputPowerOffset(5); // must be called before begin!
 ConfigLoRa_t cfg;
 cfg.frequency = RADIOLIB_UNIT_MEGA(868);
-cfg.power = 25; // usually, maximum possible output from SX1272 is +20 dBm; with the +5 dB gain, it is now +25 dBm
+// usually, maximum possible output from SX1272 is +20 dBm
+// with the +5 dB gain, it is now +25 dBm
+cfg.power = 25;
+int state = radio.begin(cfg);
+(...)
+```
+
+More complex example using a realistic lookup table (from [Meshtastic firmware repository](https://github.com/meshtastic/firmware/blob/332b5b0a2c4fec2896de3c5fa63f46d5cd05ea98/src/configuration.h))
+
+```c++
+SX1262 radio;
+const int8_t pa_lut[] = {
+  14, 14, 14, 14, 14, 14, 14, 14, 14, 14, // -9 to 0
+  14, 14, 14, 14, 14, 14, 14, 14, 14, 14, // 1 to 10
+  14, 14, 13, 13, 13, 12, 12, 11, 10, 9, 8, 7, // 11 to 22
+};
+radio.setOutputPowerOffset(pa_lut, sizeof(pa_lut)); // must be called before begin!
+ConfigLoRa_t cfg;
+cfg.frequency = RADIOLIB_UNIT_MEGA(868);
+// usually, maximum possible output from SX1272 is +22 dBm
+// using the LUT, the actual radio output will be 11 dBm
+cfg.power = 25; 
 int state = radio.begin(cfg);
 (...)
 ```
