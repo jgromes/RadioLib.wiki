@@ -7,5 +7,8 @@
 * [Certification](https://github.com/jgromes/RadioLib/wiki/LoRaWAN:-certification)
 * [Use with One Channel Hub](https://github.com/jgromes/RadioLib/wiki/LoRaWAN:-use-with-One-Channel-Hub)
 
-## Developer's diaries
+## LoRaWAN in RadioLib
+
+* [Radio compatibility](https://github.com/jgromes/RadioLib/wiki/LoRaWAN:-radio-compatibility)
+* [Known limitations](https://github.com/jgromes/RadioLib/wiki/LoRaWAN:-known-limitations)
 * [Stack internals](https://github.com/jgromes/RadioLib/wiki/LoRaWAN:-stack-internals) (about the implementation)
