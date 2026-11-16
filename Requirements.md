@@ -27,3 +27,20 @@ During Rx mode staging, the method shall perform, in order:
 During Rx mode launching, the method shall perform, in order:
 * set Rx switch state
 * send radio Rx command
+
+## `finishReceive`
+
+The method shall perform, in order:
+* set mode to standby or idle
+* flush Rx FIFO
+* clear all interrupt flags
+
+## `receive`
+
+The method shall perform, in order:
+* set mode to standby or idle
+* calculate and report timeout
+* start reception using `startReceive`
+* wait for packet reception or timeout
+* check whether reception timed out and if so, call `finishReceive` and return timeout error
+* call `readData` and return its return code
