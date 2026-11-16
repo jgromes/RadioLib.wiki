@@ -13,3 +13,17 @@ The method shall perform, in order:
 * configure publicly inaccessible settings
 * configure settings which are part of the modem configuration structure
 * configure settings which are not part of the modem configuration structure
+
+## `startReceive`
+
+During Rx mode staging, the method shall perform, in order:
+* determine modem type
+* set configuration specific to modem and header types
+* set IRQ configuration and mapping to DIO
+* clear IRQ flags
+* set Rx timeout based on Rx mode (single vs continuous, if supported)
+* launch Rx mode
+
+During Rx mode launching, the method shall perform, in order:
+* set Rx switch state
+* send radio Rx command
